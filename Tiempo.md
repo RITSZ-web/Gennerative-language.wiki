@@ -1,0 +1,1 @@
+El tiempo es solamente relativo ya que no existe tiempo ni espacio
