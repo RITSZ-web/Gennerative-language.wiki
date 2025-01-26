@@ -1,0 +1,1 @@
+Estamos en un lapso tiempo sub Real del cual uno mismo se borra por ideas o creencias que les hicieron creer desde pequeños
