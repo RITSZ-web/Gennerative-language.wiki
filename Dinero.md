@@ -1,0 +1,1 @@
+Medio electrónico físico por el cual se puede intercambiar propiedades objetos para uso personal
